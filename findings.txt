@@ -1,0 +1,11 @@
+Customers: 5,000
+Overall churn rate: 28.3%
+Churn by contract: Month-to-month 44.4%, 1 year 12.8%, 2 year 2.4%
+Churn by tenure band (months): 0-6 58.3%, 7-12 45.1%, 13-24 34.7%, 25-48 20.3%, 49+ 2.2%
+Churn by support tickets (6m): 0 13.5%, 1-2 25.1%, 3-4 40.1%, 5+ 72.6%
+Churn with autopay: 24.6% vs without: 32.8%
+Churn by plan: Basic 20.2%, Standard 27.2%, Premium 46.9%
+High-risk segment (month-to-month, 3+ tickets, no autopay): 476 customers (9.5%), churn rate 60.7%
+Monthly recurring revenue lost to churned customers: $72,308 of $220,129 total (32.8%)
+Logistic regression hold-out ROC AUC: 0.83
+Standardized coefficients (positive = raises churn risk): Monthly charge +0.60, Support tickets (6m) +0.51, Month-to-month contract +0.49, 1-year contract -0.02, Autopay enabled -0.25, 2-year contract -0.58, Tenure (months) -0.81
