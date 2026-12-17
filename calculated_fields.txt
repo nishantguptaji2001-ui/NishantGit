@@ -1,0 +1,17 @@
+Tableau calculated fields for the Profitability Explorer
+Data: orders.csv (one row per order line). Connect with Text file, then build the sheets below.
+
+Profit Ratio            SUM([Profit]) / SUM([Sales])
+Discount Band           STR(ROUND([Discount]*100,0)) + "%"
+Profit Status           IF [Profit Ratio] < 0 THEN "Loss" ELSEIF [Profit Ratio] < 0.1 THEN "Thin" ELSE "Healthy" END
+Sales YoY %             (SUM([Sales]) - LOOKUP(SUM([Sales]), -12)) / ABS(LOOKUP(SUM([Sales]), -12))      (table calc: month, across)
+Region Sales (LOD)      { FIXED [Region] : SUM([Sales]) }
+% of Region Sales       SUM([Sales]) / SUM([Region Sales (LOD)])
+Loss Orders             IF [Profit] < 0 THEN 1 ELSE 0 END
+
+Sheets
+1. Scatter: Columns SUM(Sales), Rows SUM(Profit), Detail Sub-Category, Colour Category, Size SUM(Quantity). Add a reference line at Profit = 0.
+2. Heat map: Rows Sub-Category, Columns Region, Colour = Profit Ratio (diverging red-white-blue, centre 0), Label = Profit Ratio.
+3. Trend: Columns MONTH(Order Date), Rows SUM(Sales), Analytics pane > Trend line.
+4. Discount: Columns Discount Band, Rows Profit Ratio, colour by sign.
+Dashboard: add filters (Region, Segment, Year of Order Date) as 'apply to all worksheets', filter actions from the scatter to the other sheets.

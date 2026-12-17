@@ -1,0 +1,20 @@
+// Power BI measures for the Executive Sales Dashboard
+// Model: Fact_Sales (OrderID, Date, CustomerID, ProductID, Quantity, Discount, Revenue, Cost)
+//        related to Dim_Date[Date], Dim_Product[ProductID], Dim_Customer[CustomerID]  (all one-to-many, single direction)
+// Mark Dim_Date as the Date table.
+
+Total Revenue = SUM ( Fact_Sales[Revenue] )
+Total Cost    = SUM ( Fact_Sales[Cost] )
+Profit        = [Total Revenue] - [Total Cost]
+Profit Margin % = DIVIDE ( [Profit], [Total Revenue] )
+Orders        = DISTINCTCOUNT ( Fact_Sales[OrderID] )
+Avg Order Value = DIVIDE ( [Total Revenue], [Orders] )
+
+Revenue LY    = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( Dim_Date[Date] ) )
+Revenue YoY % = DIVIDE ( [Total Revenue] - [Revenue LY], [Revenue LY] )
+Revenue Target = [Revenue LY] * 1.12
+
+Product Rank  = RANKX ( ALL ( Dim_Product[Product] ), [Total Revenue], , DESC )
+Top 8 Revenue = CALCULATE ( [Total Revenue], FILTER ( VALUES ( Dim_Product[Product] ), [Product Rank] <= 8 ) )
+
+YoY Arrow = IF ( [Revenue YoY %] >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( [Revenue YoY %] ), "0.0%" )

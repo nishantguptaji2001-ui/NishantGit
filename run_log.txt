@@ -1,0 +1,14 @@
+Found 12 files in input/
+  sales_2025_01.csv: 291 rows, delimiter ','; 0 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_02.csv: 268 rows, delimiter ','; 0 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_03.csv: 250 rows, delimiter ';'; 1 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_04.csv: 297 rows, delimiter ','; 0 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_05.csv: 309 rows, delimiter ','; 0 blank, 0 unparseable; ignored columns [-]; filled missing [region]
+  sales_2025_06.csv: 272 rows, delimiter ';'; 0 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_07.csv: 332 rows, delimiter ','; 0 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_08.csv: 303 rows, delimiter ','; 1 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_09.csv: 287 rows, delimiter ';'; 0 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_10.csv: 358 rows, delimiter ','; 0 blank, 0 unparseable; ignored columns [Notes]; filled missing [-]
+  sales_2025_11.csv: 339 rows, delimiter ','; 0 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+  sales_2025_12.csv: 379 rows, delimiter ';'; 0 blank, 0 unparseable; ignored columns [-]; filled missing [-]
+Combined 3683 rows; removed 2 duplicates; final 3681 rows.

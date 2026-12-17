@@ -1,0 +1,380 @@
+OrderID;Date;Customer;Region;Product;Units;Revenue
+6400;06.12.2025;Customer 804;East;Monitor;5;984,47
+6401;18.12.2025;Customer 308;South;Monitor;6;1 261,38
+6402;24.12.2025;Customer 354;North;Headset;6;382,18
+6403;21.12.2025;Customer 253;South;Keyboard;6;277,66
+6404;13.12.2025;Customer 164;East;Headset;2;142,87
+6405;09.12.2025;Customer 743;West;Keyboard;1;43,96
+6406;07.12.2025;Customer 253;West;Laptop;1;785,57
+6407;09.12.2025;Customer 643;South;Keyboard;6;277,18
+6408;23.12.2025;Customer 24;East;Keyboard;3;133,40
+6409;16.12.2025;Customer 327;South;Webcam;1;57,15
+6410;08.12.2025;Customer 182;East;Webcam;5;287,17
+6411;17.12.2025;Customer 543;West;Headset;2;134,31
+6412;25.12.2025;Customer 545;East;Laptop;5;3 731,87
+6413;05.12.2025;Customer 520;West;Webcam;2;104,07
+6414;10.12.2025;Customer 247;West;Webcam;6;335,39
+6415;06.12.2025;Customer 157;South;Webcam;2;105,12
+6416;24.12.2025;Customer 76;North;Monitor;4;756,74
+6417;27.12.2025;Customer 896;East;Webcam;3;155,49
+6418;24.12.2025;Customer 756;North;Keyboard;5;223,41
+6419;22.12.2025;Customer 665;North;Laptop;2;1 635,37
+6420;22.12.2025;Customer 226;West;Headset;6;398,18
+6421;20.12.2025;Customer 852;South;Laptop;2;1 579,06
+6422;07.12.2025;Customer 194;North;Webcam;5;274,51
+6423;09.12.2025;Customer 789;North;Monitor;1;209,93
+6424;02.12.2025;Customer 643;North;Keyboard;3;136,62
+6425;17.12.2025;Customer 288;North;Headset;3;218,62
+6426;15.12.2025;Customer 554;North;Keyboard;1;42,82
+6427;06.12.2025;Customer 68;West;Headset;4;253,19
+6428;14.12.2025;Customer 699;South;Headset;3;206,03
+6429;12.12.2025;Customer 201;East;Laptop;3;2 363,40
+6430;09.12.2025;Customer 62;South;Webcam;5;255,11
+6431;08.12.2025;Customer 825;North;Webcam;5;251,89
+6432;16.12.2025;Customer 821;West;Laptop;1;759,21
+6433;02.12.2025;Customer 73;North;Webcam;5;273,70
+6434;09.12.2025;Customer 469;East;Monitor;4;880,12
+6435;01.12.2025;Customer 576;East;Headset;5;342,73
+6436;03.12.2025;Customer 736;West;Monitor;3;572,49
+6437;17.12.2025;Customer 459;East;Monitor;4;793,43
+6438;19.12.2025;Customer 809;South;Laptop;5;3 690,91
+6439;04.12.2025;Customer 353;North;Monitor;3;659,70
+6440;09.12.2025;Customer 597;West;Laptop;3;2 426,39
+6441;13.12.2025;Customer 717;West;Webcam;4;200,18
+6442;08.12.2025;Customer 825;North;Webcam;3;159,25
+6443;14.12.2025;Customer 845;East;Monitor;4;810,42
+6444;27.12.2025;Customer 781;South;Monitor;5;1 015,12
+6445;21.12.2025;Customer 799;South;Webcam;2;113,28
+6446;17.12.2025;Customer 623;East;Monitor;6;1 259,02
+6447;12.12.2025;Customer 796;South;Webcam;3;153,61
+6448;03.12.2025;Customer 813;East;Headset;6;438,45
+6449;23.12.2025;Customer 169;North;Webcam;3;166,96
+6450;16.12.2025;Customer 265;South;Webcam;4;222,46
+6451;25.12.2025;Customer 522;East;Keyboard;6;272,24
+6452;07.12.2025;Customer 314;South;Monitor;4;812,38
+6453;16.12.2025;Customer 613;South;Laptop;2;1 592,51
+6454;18.12.2025;Customer 307;North;Laptop;2;1 461,25
+6455;22.12.2025;Customer 623;East;Headset;4;293,39
+6456;03.12.2025;Customer 476;North;Laptop;1;791,43
+6457;27.12.2025;Customer 421;West;Laptop;3;2 394,27
+6458;20.12.2025;Customer 314;North;Keyboard;5;229,71
+6459;10.12.2025;Customer 219;North;Laptop;6;4 513,46
+6460;06.12.2025;Customer 183;South;Laptop;2;1 471,20
+6461;09.12.2025;Customer 46;South;Monitor;4;758,34
+6462;03.12.2025;Customer 168;East;Laptop;2;1 502,75
+6463;24.12.2025;Customer 162;West;Webcam;2;105,35
+6464;19.12.2025;Customer 20;East;Keyboard;2;94,38
+6465;03.12.2025;Customer 326;West;Laptop;5;3 800,49
+6466;02.12.2025;Customer 561;West;Monitor;3;612,67
+6467;02.12.2025;Customer 388;South;Keyboard;2;84,83
+6468;04.12.2025;Customer 689;West;Webcam;1;56,53
+6469;17.12.2025;Customer 591;West;Monitor;3;574,03
+6470;25.12.2025;Customer 220;South;Laptop;3;2 361,95
+6471;21.12.2025;Customer 741;North;Webcam;2;100,56
+6472;12.12.2025;Customer 330;South;Headset;3;194,82
+6473;21.12.2025;Customer 483;South;Laptop;5;3 769,36
+6474;11.12.2025;Customer 610;West;Webcam;2;107,06
+6475;17.12.2025;Customer 171;West;Webcam;1;57,74
+6476;09.12.2025;Customer 656;South;Monitor;6;1 320,35
+6477;25.12.2025;Customer 29;East;Headset;5;340,01
+6478;07.12.2025;Customer 662;North;Headset;6;436,45
+6479;20.12.2025;Customer 585;South;Laptop;6;4 878,60
+6480;04.12.2025;Customer 585;North;Webcam;1;52,21
+6481;27.12.2025;Customer 261;East;Monitor;1;207,01
+6482;16.12.2025;Customer 521;East;Keyboard;1;46,40
+6483;12.12.2025;Customer 421;North;Laptop;5;3 649,75
+6484;12.12.2025;Customer 601;West;Monitor;1;200,36
+6485;10.12.2025;Customer 721;North;Headset;5;356,21
+6486;21.12.2025;Customer 51;South;Laptop;5;4 015,96
+6487;23.12.2025;Customer 51;North;Monitor;1;201,65
+6488;06.12.2025;Customer 858;East;Keyboard;1;43,23
+6489;15.12.2025;Customer 706;West;Monitor;5;1 033,65
+6490;10.12.2025;Customer 440;West;Webcam;3;166,05
+6491;20.12.2025;Customer 526;North;Webcam;3;166,60
+6492;19.12.2025;Customer 791;South;Laptop;4;3 058,87
+6493;27.12.2025;Customer 13;East;Headset;4;272,06
+6494;19.12.2025;Customer 49;South;Headset;3;199,65
+6495;22.12.2025;Customer 866;South;Keyboard;3;138,52
+6496;10.12.2025;Customer 357;South;Keyboard;3;125,19
+6497;15.12.2025;Customer 742;East;Monitor;6;1 193,09
+6498;07.12.2025;Customer 544;South;Monitor;3;653,65
+6499;01.12.2025;Customer 275;North;Headset;1;64,03
+6500;26.12.2025;Customer 437;South;Webcam;6;324,45
+6501;10.12.2025;Customer 445;East;Webcam;4;203,97
+6502;18.12.2025;Customer 554;North;Keyboard;1;45,06
+6503;27.12.2025;Customer 61;North;Webcam;4;218,71
+6504;25.12.2025;Customer 119;East;Keyboard;4;183,98
+6505;10.12.2025;Customer 749;West;Monitor;2;395,89
+6506;23.12.2025;Customer 369;North;Headset;3;198,69
+6507;02.12.2025;Customer 506;North;Monitor;4;826,73
+6508;18.12.2025;Customer 60;South;Webcam;2;99,39
+6509;22.12.2025;Customer 422;North;Monitor;2;399,63
+6510;03.12.2025;Customer 129;North;Webcam;2;106,49
+6511;14.12.2025;Customer 759;East;Monitor;1;199,28
+6512;23.12.2025;Customer 772;South;Laptop;3;2 224,91
+6513;14.12.2025;Customer 650;East;Laptop;4;2 963,44
+6514;04.12.2025;Customer 859;West;Laptop;6;4 528,46
+6515;18.12.2025;Customer 548;West;Keyboard;5;202,91
+6516;27.12.2025;Customer 422;East;Webcam;1;49,64
+6517;11.12.2025;Customer 584;East;Webcam;3;162,24
+6518;24.12.2025;Customer 102;South;Headset;6;418,37
+6519;07.12.2025;Customer 405;West;Keyboard;3;125,31
+6520;08.12.2025;Customer 770;East;Laptop;3;2 306,61
+6521;02.12.2025;Customer 856;West;Headset;1;65,34
+6522;12.12.2025;Customer 617;North;Headset;2;135,97
+6523;09.12.2025;Customer 417;North;Headset;4;274,77
+6524;25.12.2025;Customer 612;North;Headset;1;64,96
+6525;03.12.2025;Customer 244;West;Laptop;5;3 905,60
+6526;13.12.2025;Customer 650;East;Monitor;2;439,47
+6527;24.12.2025;Customer 748;West;Webcam;1;52,30
+6528;08.12.2025;Customer 741;East;Laptop;6;4 602,43
+6529;10.12.2025;Customer 740;West;Laptop;3;2 364,61
+6530;09.12.2025;Customer 226;South;Keyboard;1;40,75
+6531;15.12.2025;Customer 125;West;Headset;2;129,40
+6532;25.12.2025;Customer 295;West;Monitor;6;1 289,34
+6533;26.12.2025;Customer 767;East;Keyboard;3;127,48
+6534;07.12.2025;Customer 452;West;Headset;1;73,31
+6535;20.12.2025;Customer 200;West;Webcam;3;160,87
+6536;18.12.2025;Customer 159;East;Keyboard;5;223,48
+6537;09.12.2025;Customer 365;South;Webcam;5;280,94
+6538;01.12.2025;Customer 748;South;Laptop;4;2 928,15
+6539;04.12.2025;Customer 755;North;Keyboard;1;41,47
+6540;27.12.2025;Customer 177;South;Webcam;2;104,86
+6541;03.12.2025;Customer 300;West;Monitor;3;610,46
+6542;16.12.2025;Customer 785;West;Webcam;5;263,14
+6543;18.12.2025;Customer 818;North;Laptop;3;2 125,34
+6544;11.12.2025;Customer 32;East;Laptop;5;3 630,59
+6545;07.12.2025;Customer 719;East;Webcam;1;49,97
+6546;06.12.2025;Customer 865;West;Keyboard;1;42,82
+6547;01.12.2025;Customer 17;South;Monitor;3;601,59
+6548;07.12.2025;Customer 838;East;Headset;1;65,90
+6549;15.12.2025;Customer 609;South;Monitor;5;990,93
+6550;10.12.2025;Customer 269;South;Laptop;5;3 648,57
+6551;14.12.2025;Customer 340;West;Monitor;2;381,11
+6552;23.12.2025;Customer 309;South;Monitor;4;847,70
+6553;12.12.2025;Customer 833;West;Keyboard;4;170,57
+6554;22.12.2025;Customer 156;South;Keyboard;2;89,67
+6555;06.12.2025;Customer 180;West;Webcam;1;51,22
+6556;11.12.2025;Customer 215;North;Keyboard;4;178,82
+6557;13.12.2025;Customer 638;South;Headset;4;264,92
+6558;04.12.2025;Customer 750;North;Webcam;6;311,85
+6559;25.12.2025;Customer 386;East;Keyboard;5;231,13
+6560;27.12.2025;Customer 744;East;Laptop;1;798,11
+6561;09.12.2025;Customer 449;South;Webcam;3;167,59
+6562;19.12.2025;Customer 95;West;Webcam;4;221,96
+6563;23.12.2025;Customer 48;East;Monitor;5;979,44
+6564;07.12.2025;Customer 463;South;Webcam;2;100,23
+6565;27.12.2025;Customer 57;North;Keyboard;1;45,14
+6566;14.12.2025;Customer 184;East;Headset;6;396,81
+6567;22.12.2025;Customer 747;East;Laptop;3;2 390,44
+6568;02.12.2025;Customer 890;East;Laptop;3;2 379,91
+6569;13.12.2025;Customer 173;West;Laptop;5;3 846,97
+6570;27.12.2025;Customer 270;East;Laptop;3;2 312,47
+6571;23.12.2025;Customer 461;South;Monitor;3;584,58
+6572;12.12.2025;Customer 561;South;Headset;2;126,26
+6573;13.12.2025;Customer 22;West;Keyboard;6;259,38
+6574;23.12.2025;Customer 303;South;Laptop;3;2 241,65
+6575;18.12.2025;Customer 577;North;Keyboard;3;128,99
+6576;05.12.2025;Customer 898;South;Monitor;6;1 249,43
+6577;09.12.2025;Customer 336;East;Monitor;1;219,90
+6578;06.12.2025;Customer 748;North;Laptop;6;4 319,07
+6579;26.12.2025;Customer 787;West;Monitor;6;1 295,07
+6580;13.12.2025;Customer 561;West;Webcam;2;106,13
+6581;20.12.2025;Customer 872;East;Monitor;3;650,50
+6582;06.12.2025;Customer 260;East;Webcam;1;50,96
+6583;20.12.2025;Customer 15;North;Webcam;2;113,05
+6584;24.12.2025;Customer 425;South;Laptop;5;3 539,80
+6585;10.12.2025;Customer 453;West;Webcam;4;219,35
+6586;25.12.2025;Customer 257;North;Keyboard;6;275,22
+6587;17.12.2025;Customer 490;East;Webcam;1;54,64
+6588;24.12.2025;Customer 768;East;Webcam;5;251,93
+6589;04.12.2025;Customer 649;South;Monitor;4;832,51
+6590;09.12.2025;Customer 892;East;Webcam;4;201,49
+6591;04.12.2025;Customer 307;South;Laptop;2;1 516,31
+6592;22.12.2025;Customer 289;West;Laptop;4;2 873,66
+6593;07.12.2025;Customer 202;South;Laptop;4;2 967,70
+6594;12.12.2025;Customer 828;East;Webcam;1;51,06
+6595;02.12.2025;Customer 678;South;Laptop;1;715,48
+6596;14.12.2025;Customer 545;South;Laptop;1;714,40
+6597;06.12.2025;Customer 834;East;Monitor;2;382,42
+6598;02.12.2025;Customer 339;North;Headset;2;141,93
+6599;05.12.2025;Customer 207;East;Laptop;5;3 538,19
+6600;18.12.2025;Customer 722;West;Keyboard;4;176,53
+6601;26.12.2025;Customer 858;North;Webcam;6;320,38
+6602;10.12.2025;Customer 377;East;Keyboard;1;40,65
+6603;03.12.2025;Customer 503;West;Webcam;1;54,16
+6604;17.12.2025;Customer 69;East;Laptop;6;4 680,66
+6605;18.12.2025;Customer 396;South;Laptop;1;768,00
+6606;19.12.2025;Customer 641;South;Keyboard;6;245,57
+6607;04.12.2025;Customer 585;West;Laptop;3;2 436,29
+6608;25.12.2025;Customer 273;North;Laptop;6;4 492,22
+6609;19.12.2025;Customer 107;West;Headset;6;386,05
+6610;19.12.2025;Customer 127;North;Keyboard;4;163,20
+6611;01.12.2025;Customer 62;West;Keyboard;5;205,57
+6612;04.12.2025;Customer 330;North;Headset;5;357,75
+6613;22.12.2025;Customer 323;North;Monitor;1;204,53
+6614;15.12.2025;Customer 310;East;Keyboard;3;132,49
+6615;07.12.2025;Customer 193;West;Keyboard;4;171,14
+6616;17.12.2025;Customer 25;West;Keyboard;5;218,53
+6617;24.12.2025;Customer 669;North;Headset;1;66,64
+6618;12.12.2025;Customer 565;South;Monitor;1;215,10
+6619;12.12.2025;Customer 89;South;Webcam;1;53,23
+6620;03.12.2025;Customer 176;North;Headset;6;413,51
+6621;23.12.2025;Customer 434;South;Laptop;3;2 413,74
+6622;17.12.2025;Customer 844;West;Webcam;1;56,49
+6623;03.12.2025;Customer 147;North;Monitor;1;194,29
+6624;23.12.2025;Customer 369;East;Headset;4;273,00
+6625;19.12.2025;Customer 233;South;Headset;1;68,25
+6626;08.12.2025;Customer 552;North;Webcam;5;256,07
+6627;10.12.2025;Customer 27;North;Headset;3;216,04
+6628;14.12.2025;Customer 123;South;Laptop;1;705,05
+6629;19.12.2025;Customer 719;South;Laptop;3;2 296,34
+6630;04.12.2025;Customer 73;South;Webcam;6;337,32
+6631;22.12.2025;Customer 535;North;Webcam;6;306,66
+6632;03.12.2025;Customer 13;North;Keyboard;2;86,68
+6633;11.12.2025;Customer 123;North;Keyboard;4;180,10
+6634;24.12.2025;Customer 651;West;Webcam;4;216,21
+6635;10.12.2025;Customer 774;East;Keyboard;3;139,33
+6636;24.12.2025;Customer 808;North;Laptop;2;1 628,89
+6637;08.12.2025;Customer 231;East;Headset;5;326,50
+6638;15.12.2025;Customer 734;North;Keyboard;3;140,62
+6639;10.12.2025;Customer 253;East;Laptop;4;3 049,03
+6640;01.12.2025;Customer 402;North;Webcam;6;299,02
+6641;08.12.2025;Customer 460;East;Monitor;6;1 196,64
+6642;24.12.2025;Customer 393;North;Keyboard;3;127,07
+6643;05.12.2025;Customer 352;North;Keyboard;3;128,20
+6644;25.12.2025;Customer 662;East;Webcam;1;53,75
+6645;26.12.2025;Customer 170;West;Laptop;4;3 023,93
+6646;18.12.2025;Customer 475;West;Laptop;2;1 432,39
+6647;01.12.2025;Customer 108;West;Webcam;1;52,63
+6648;05.12.2025;Customer 543;West;Monitor;6;1 257,72
+6649;05.12.2025;Customer 743;South;Laptop;3;2 274,27
+6650;07.12.2025;Customer 634;South;Keyboard;3;136,82
+6651;09.12.2025;Customer 882;North;Webcam;2;105,25
+6652;09.12.2025;Customer 102;South;Monitor;5;1 031,95
+6653;22.12.2025;Customer 99;East;Monitor;1;217,26
+6654;10.12.2025;Customer 732;North;Laptop;5;3 746,39
+6655;14.12.2025;Customer 829;West;Webcam;3;160,48
+6656;23.12.2025;Customer 687;North;Keyboard;5;223,10
+6657;02.12.2025;Customer 383;South;Keyboard;5;225,09
+6658;12.12.2025;Customer 865;North;Webcam;6;304,66
+6659;18.12.2025;Customer 102;South;Webcam;5;267,46
+6660;18.12.2025;Customer 115;South;Headset;3;207,60
+6661;21.12.2025;Customer 621;East;Headset;3;194,09
+6662;25.12.2025;Customer 684;North;Headset;2;129,18
+6663;09.12.2025;Customer 82;South;Keyboard;1;41,39
+6664;15.12.2025;Customer 791;South;Keyboard;2;92,65
+6665;23.12.2025;Customer 271;North;Monitor;4;833,62
+6666;15.12.2025;Customer 126;South;Laptop;1;739,74
+6667;15.12.2025;Customer 709;North;Monitor;6;1 242,48
+6668;05.12.2025;Customer 27;West;Laptop;2;1 584,77
+6669;23.12.2025;Customer 465;West;Webcam;5;247,54
+6670;01.12.2025;Customer 175;South;Monitor;2;403,47
+6671;13.12.2025;Customer 768;South;Headset;6;419,55
+6672;02.12.2025;Customer 564;East;Laptop;2;1 449,87
+6673;23.12.2025;Customer 497;North;Keyboard;6;264,67
+6674;04.12.2025;Customer 383;West;Keyboard;3;133,64
+6675;05.12.2025;Customer 406;South;Webcam;4;210,38
+6676;19.12.2025;Customer 893;South;Keyboard;3;136,91
+6677;03.12.2025;Customer 674;West;Keyboard;4;167,28
+6678;23.12.2025;Customer 770;East;Headset;4;293,28
+6679;03.12.2025;Customer 708;South;Monitor;5;1 059,69
+6680;07.12.2025;Customer 740;South;Laptop;3;2 400,87
+6681;24.12.2025;Customer 328;South;Headset;4;290,35
+6682;19.12.2025;Customer 385;South;Webcam;3;156,14
+6683;06.12.2025;Customer 529;North;Keyboard;1;44,89
+6684;15.12.2025;Customer 315;South;Headset;5;331,26
+6685;25.12.2025;Customer 322;East;Monitor;3;640,98
+6686;25.12.2025;Customer 569;East;Webcam;5;279,21
+6687;07.12.2025;Customer 888;West;Laptop;2;1 490,93
+6688;25.12.2025;Customer 689;West;Webcam;6;298,77
+6689;06.12.2025;Customer 71;North;Headset;4;288,39
+6690;01.12.2025;Customer 618;East;Headset;6;404,73
+6691;01.12.2025;Customer 133;North;Keyboard;6;269,67
+6692;12.12.2025;Customer 223;South;Laptop;2;1 619,33
+6693;15.12.2025;Customer 580;North;Headset;2;132,97
+6694;23.12.2025;Customer 175;North;Monitor;2;433,21
+6695;19.12.2025;Customer 734;South;Monitor;5;1 069,34
+6696;20.12.2025;Customer 188;South;Headset;5;340,70
+6697;20.12.2025;Customer 298;East;Webcam;1;53,81
+6698;15.12.2025;Customer 319;South;Webcam;5;262,48
+6699;25.12.2025;Customer 385;West;Monitor;3;572,08
+6700;26.12.2025;Customer 135;South;Keyboard;1;45,20
+6701;20.12.2025;Customer 228;East;Laptop;4;3 157,14
+6702;12.12.2025;Customer 835;East;Laptop;1;777,59
+6703;21.12.2025;Customer 155;North;Monitor;6;1 182,94
+6704;11.12.2025;Customer 246;North;Keyboard;1;45,35
+6705;21.12.2025;Customer 87;North;Laptop;5;3 578,31
+6706;02.12.2025;Customer 442;East;Monitor;3;657,19
+6707;15.12.2025;Customer 256;East;Monitor;5;1 001,78
+6708;05.12.2025;Customer 621;West;Webcam;3;171,63
+6709;02.12.2025;Customer 75;West;Headset;6;418,94
+6710;14.12.2025;Customer 330;North;Webcam;6;326,09
+6711;23.12.2025;Customer 419;South;Webcam;1;54,22
+6712;03.12.2025;Customer 217;South;Webcam;1;51,63
+6713;09.12.2025;Customer 511;South;Monitor;4;873,79
+6714;23.12.2025;Customer 89;East;Laptop;5;4 029,86
+6715;16.12.2025;Customer 591;East;Keyboard;1;41,07
+6716;11.12.2025;Customer 100;North;Monitor;2;425,56
+6717;11.12.2025;Customer 300;West;Keyboard;6;257,83
+6718;22.12.2025;Customer 406;North;Headset;1;67,22
+6719;01.12.2025;Customer 31;East;Webcam;2;106,29
+6720;13.12.2025;Customer 625;West;Headset;1;64,88
+6721;01.12.2025;Customer 349;North;Monitor;3;572,97
+6722;08.12.2025;Customer 305;West;Monitor;4;772,09
+6723;09.12.2025;Customer 189;South;Webcam;5;251,93
+6724;07.12.2025;Customer 632;East;Webcam;5;265,28
+6725;02.12.2025;Customer 781;East;Keyboard;3;126,93
+6726;15.12.2025;Customer 45;East;Laptop;4;2 907,11
+6727;18.12.2025;Customer 576;West;Laptop;1;753,91
+6728;14.12.2025;Customer 655;West;Headset;3;192,36
+6729;03.12.2025;Customer 295;South;Laptop;6;4 443,64
+6730;03.12.2025;Customer 715;South;Monitor;5;1 047,26
+6731;09.12.2025;Customer 862;South;Keyboard;5;203,66
+6732;09.12.2025;Customer 448;South;Monitor;2;437,03
+6733;05.12.2025;Customer 854;West;Keyboard;1;44,18
+6734;09.12.2025;Customer 800;North;Keyboard;5;230,75
+6735;08.12.2025;Customer 638;South;Keyboard;1;46,39
+6736;09.12.2025;Customer 535;North;Monitor;2;378,63
+6737;07.12.2025;Customer 294;West;Headset;1;65,07
+6738;06.12.2025;Customer 190;East;Laptop;2;1 557,34
+6739;22.12.2025;Customer 246;East;Headset;5;363,36
+6740;19.12.2025;Customer 786;West;Keyboard;5;214,75
+6741;02.12.2025;Customer 219;North;Keyboard;6;282,87
+6742;10.12.2025;Customer 228;North;Headset;6;395,82
+6743;23.12.2025;Customer 45;South;Headset;2;139,14
+6744;02.12.2025;Customer 30;South;Webcam;5;260,39
+6745;23.12.2025;Customer 22;East;Webcam;6;319,08
+6746;13.12.2025;Customer 280;East;Laptop;2;1 587,74
+6747;02.12.2025;Customer 356;North;Headset;3;197,99
+6748;07.12.2025;Customer 373;North;Keyboard;4;179,57
+6749;08.12.2025;Customer 7;East;Laptop;2;1 520,48
+6750;04.12.2025;Customer 75;North;Headset;1;63,40
+6751;27.12.2025;Customer 180;East;Laptop;1;709,25
+6752;19.12.2025;Customer 889;West;Monitor;6;1 239,19
+6753;17.12.2025;Customer 97;West;Webcam;6;299,34
+6754;27.12.2025;Customer 577;East;Webcam;3;153,89
+6755;27.12.2025;Customer 391;South;Keyboard;6;268,97
+6756;03.12.2025;Customer 336;East;Webcam;6;334,44
+6757;10.12.2025;Customer 201;North;Webcam;2;102,79
+6758;01.12.2025;Customer 82;North;Headset;3;218,78
+6759;15.12.2025;Customer 234;North;Webcam;1;56,72
+6760;01.12.2025;Customer 895;East;Keyboard;2;90,97
+6761;26.12.2025;Customer 392;West;Webcam;1;50,72
+6762;27.12.2025;Customer 22;South;Laptop;5;3 652,39
+6763;16.12.2025;Customer 121;South;Keyboard;6;262,62
+6764;26.12.2025;Customer 182;South;Monitor;2;413,17
+6765;22.12.2025;Customer 785;South;Webcam;1;52,97
+6766;16.12.2025;Customer 338;South;Laptop;2;1 418,52
+6767;02.12.2025;Customer 95;West;Laptop;4;3 078,78
+6768;17.12.2025;Customer 327;South;Headset;5;353,40
+6769;16.12.2025;Customer 801;West;Monitor;1;205,10
+6770;09.12.2025;Customer 816;East;Headset;3;202,47
+6771;25.12.2025;Customer 413;East;Monitor;1;214,88
+6772;19.12.2025;Customer 365;South;Monitor;5;1 093,29
+6773;20.12.2025;Customer 796;East;Monitor;3;581,68
+6774;25.12.2025;Customer 636;South;Laptop;2;1 630,30
+6775;03.12.2025;Customer 799;East;Keyboard;6;277,10
+6776;24.12.2025;Customer 728;North;Monitor;3;634,70
+6777;21.12.2025;Customer 584;East;Laptop;3;2 219,15
+6778;05.12.2025;Customer 774;South;Laptop;5;4 059,16

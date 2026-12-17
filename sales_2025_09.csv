@@ -1,0 +1,288 @@
+OrderID;Date;Customer;Region;Product;Units;Revenue
+5200;01.09.2025;Customer 403;East;Webcam;5;284,77
+5201;21.09.2025;Customer 319;South;Monitor;6;1 244,81
+5202;26.09.2025;Customer 240;West;Monitor;2;404,72
+5203;14.09.2025;Customer 623;South;Laptop;1;769,18
+5204;15.09.2025;Customer 70;South;Headset;1;63,12
+5205;25.09.2025;Customer 504;North;Monitor;4;800,32
+5206;24.09.2025;Customer 822;South;Headset;1;69,35
+5207;21.09.2025;Customer 610;South;Headset;5;342,10
+5208;11.09.2025;Customer 686;North;Monitor;4;807,95
+5209;08.09.2025;Customer 121;East;Monitor;1;191,79
+5210;08.09.2025;Customer 728;North;Keyboard;6;272,91
+5211;22.09.2025;Customer 386;South;Monitor;4;759,95
+5212;26.09.2025;Customer 613;West;Webcam;6;326,28
+5213;27.09.2025;Customer 842;East;Webcam;6;317,02
+5214;15.09.2025;Customer 35;North;Monitor;2;380,31
+5215;23.09.2025;Customer 82;North;Laptop;4;3 201,95
+5216;24.09.2025;Customer 365;West;Laptop;2;1 598,57
+5217;27.09.2025;Customer 507;South;Keyboard;5;213,79
+5218;12.09.2025;Customer 533;West;Keyboard;3;128,70
+5219;27.09.2025;Customer 41;East;Headset;6;437,08
+5220;26.09.2025;Customer 498;East;Keyboard;1;47,00
+5221;19.09.2025;Customer 438;West;Laptop;5;3 941,72
+5222;25.09.2025;Customer 203;West;Headset;3;207,90
+5223;17.09.2025;Customer 14;North;Headset;2;134,29
+5224;27.09.2025;Customer 283;West;Headset;1;66,38
+5225;01.09.2025;Customer 732;South;Monitor;5;947,45
+5226;16.09.2025;Customer 463;South;Keyboard;3;141,06
+5227;05.09.2025;Customer 317;West;Laptop;1;703,36
+5228;19.09.2025;Customer 292;North;Monitor;4;878,45
+5229;21.09.2025;Customer 436;North;Laptop;6;4 638,26
+5230;10.09.2025;Customer 550;North;Monitor;2;388,69
+5231;27.09.2025;Customer 8;North;Keyboard;1;40,63
+5232;21.09.2025;Customer 450;North;Keyboard;3;137,96
+5233;25.09.2025;Customer 433;South;Headset;4;279,48
+5234;06.09.2025;Customer 198;East;Webcam;5;264,68
+5235;19.09.2025;Customer 483;North;Keyboard;2;82,91
+5236;01.09.2025;Customer 643;West;Keyboard;5;229,75
+5237;18.09.2025;Customer 659;East;Laptop;1;811,87
+5238;14.09.2025;Customer 460;East;Laptop;6;4 539,66
+5239;13.09.2025;Customer 425;South;Webcam;4;214,09
+5240;11.09.2025;Customer 846;East;Headset;4;291,48
+5241;25.09.2025;Customer 663;North;Monitor;2;406,84
+5242;02.09.2025;Customer 777;East;Monitor;6;1 147,95
+5243;02.09.2025;Customer 384;West;Keyboard;4;173,76
+5244;19.09.2025;Customer 668;North;Monitor;2;422,00
+5245;10.09.2025;Customer 580;North;Keyboard;1;44,78
+5246;24.09.2025;Customer 574;East;Webcam;1;56,11
+5247;05.09.2025;Customer 290;South;Keyboard;3;129,37
+5248;18.09.2025;Customer 642;North;Monitor;6;1 136,20
+5249;25.09.2025;Customer 864;East;Headset;2;131,07
+5250;19.09.2025;Customer 553;North;Laptop;4;3 138,58
+5251;17.09.2025;Customer 825;East;Monitor;3;659,24
+5252;16.09.2025;Customer 476;West;Webcam;5;254,18
+5253;04.09.2025;Customer 587;North;Keyboard;3;124,07
+5254;24.09.2025;Customer 148;East;Laptop;3;2 335,24
+5255;21.09.2025;Customer 43;South;Laptop;2;1 425,62
+5256;07.09.2025;Customer 185;East;Laptop;1;737,84
+5257;13.09.2025;Customer 36;East;Webcam;2;105,36
+5258;19.09.2025;Customer 391;North;Headset;6;421,58
+5259;26.09.2025;Customer 137;West;Keyboard;6;256,62
+5260;13.09.2025;Customer 507;South;Keyboard;1;42,15
+5261;25.09.2025;Customer 368;South;Headset;5;316,93
+5262;15.09.2025;Customer 844;West;Laptop;4;2 905,71
+5263;13.09.2025;Customer 770;East;Webcam;4;215,81
+5264;05.09.2025;Customer 878;South;Keyboard;3;133,32
+5265;23.09.2025;Customer 830;South;Headset;6;419,99
+5266;26.09.2025;Customer 234;West;Monitor;5;965,69
+5267;14.09.2025;Customer 830;East;Monitor;3;618,82
+5268;19.09.2025;Customer 447;West;Laptop;4;2 947,54
+5269;07.09.2025;Customer 23;West;Monitor;6;1 159,87
+5270;01.09.2025;Customer 462;North;Laptop;1;762,08
+5271;21.09.2025;Customer 224;South;Webcam;6;329,01
+5272;26.09.2025;Customer 774;East;Monitor;1;194,92
+5273;17.09.2025;Customer 340;West;Headset;6;436,90
+5274;26.09.2025;Customer 199;East;Headset;4;275,15
+5275;09.09.2025;Customer 512;North;Keyboard;4;185,78
+5276;10.09.2025;Customer 102;East;Webcam;3;158,77
+5277;20.09.2025;Customer 775;North;Keyboard;5;214,56
+5278;13.09.2025;Customer 125;West;Headset;5;337,30
+5279;07.09.2025;Customer 263;South;Headset;5;359,62
+5280;23.09.2025;Customer 866;South;Webcam;3;164,43
+5281;08.09.2025;Customer 491;West;Keyboard;3;141,18
+5282;14.09.2025;Customer 649;South;Headset;4;263,12
+5283;23.09.2025;Customer 317;East;Monitor;1;201,93
+5284;23.09.2025;Customer 584;South;Laptop;4;3 160,73
+5285;24.09.2025;Customer 247;North;Keyboard;2;86,00
+5286;24.09.2025;Customer 175;South;Keyboard;6;266,15
+5287;17.09.2025;Customer 828;East;Laptop;6;4 598,23
+5288;13.09.2025;Customer 77;North;Headset;2;141,03
+5289;07.09.2025;Customer 712;East;Webcam;1;57,26
+5290;09.09.2025;Customer 783;West;Keyboard;5;227,83
+5291;07.09.2025;Customer 563;East;Keyboard;1;44,10
+5292;10.09.2025;Customer 68;East;Webcam;4;216,77
+5293;10.09.2025;Customer 626;North;Keyboard;2;83,27
+5294;22.09.2025;Customer 348;West;Monitor;4;823,95
+5295;07.09.2025;Customer 411;West;Headset;6;416,15
+5296;08.09.2025;Customer 337;East;Keyboard;2;92,27
+5297;20.09.2025;Customer 741;North;Webcam;1;51,81
+5298;07.09.2025;Customer 4;South;Keyboard;5;218,79
+5299;08.09.2025;Customer 661;East;Monitor;3;622,48
+5300;14.09.2025;Customer 661;North;Laptop;4;3 006,68
+5301;08.09.2025;Customer 128;North;Keyboard;4;169,34
+5302;14.09.2025;Customer 191;North;Laptop;5;3 847,37
+5303;04.09.2025;Customer 335;West;Laptop;3;2 418,26
+5304;16.09.2025;Customer 218;East;Laptop;3;2 395,88
+5305;20.09.2025;Customer 882;South;Webcam;3;156,85
+5306;15.09.2025;Customer 898;South;Keyboard;5;223,18
+5307;24.09.2025;Customer 886;South;Laptop;4;3 087,35
+5308;20.09.2025;Customer 135;North;Headset;6;437,72
+5309;07.09.2025;Customer 132;South;Headset;6;434,56
+5310;17.09.2025;Customer 561;West;Laptop;5;4 052,33
+5311;18.09.2025;Customer 852;West;Webcam;3;150,75
+5312;17.09.2025;Customer 309;North;Webcam;3;157,80
+5313;17.09.2025;Customer 513;North;Keyboard;4;178,85
+5314;21.09.2025;Customer 340;North;Laptop;4;3 045,14
+5315;09.09.2025;Customer 104;North;Keyboard;5;235,56
+5316;19.09.2025;Customer 41;North;Monitor;2;380,60
+5317;21.09.2025;Customer 47;East;Keyboard;3;126,95
+5318;18.09.2025;Customer 223;West;Headset;6;432,51
+5319;17.09.2025;Customer 649;West;Keyboard;5;214,46
+5320;22.09.2025;Customer 11;South;Keyboard;2;89,50
+5321;14.09.2025;Customer 269;West;Laptop;2;1 410,69
+5322;14.09.2025;Customer 527;South;Laptop;3;2 172,24
+5323;19.09.2025;Customer 599;South;Keyboard;5;212,06
+5324;22.09.2025;Customer 39;North;Headset;1;72,14
+5325;18.09.2025;Customer 27;South;Keyboard;4;173,52
+5326;23.09.2025;Customer 317;West;Keyboard;5;232,45
+5327;14.09.2025;Customer 689;West;Keyboard;2;87,85
+5328;09.09.2025;Customer 629;East;Webcam;1;56,35
+5329;17.09.2025;Customer 346;South;Keyboard;1;46,45
+5330;20.09.2025;Customer 722;South;Webcam;2;103,89
+5331;27.09.2025;Customer 826;North;Headset;5;325,73
+5332;03.09.2025;Customer 533;East;Laptop;2;1 523,01
+5333;10.09.2025;Customer 875;South;Monitor;5;1 003,51
+5334;05.09.2025;Customer 641;East;Headset;1;66,29
+5335;25.09.2025;Customer 672;South;Laptop;6;4 836,53
+5336;26.09.2025;Customer 814;North;Webcam;2;110,51
+5337;19.09.2025;Customer 594;North;Keyboard;2;89,30
+5338;23.09.2025;Customer 136;South;Laptop;2;1 553,63
+5339;16.09.2025;Customer 359;South;Webcam;2;101,76
+5340;07.09.2025;Customer 190;South;Keyboard;3;125,69
+5341;05.09.2025;Customer 293;East;Webcam;2;104,24
+5342;05.09.2025;Customer 23;South;Monitor;2;408,30
+5343;08.09.2025;Customer 456;West;Laptop;2;1 455,63
+5344;08.09.2025;Customer 425;South;Headset;3;215,54
+5345;14.09.2025;Customer 412;South;Laptop;5;3 777,90
+5346;12.09.2025;Customer 784;South;Laptop;6;4 824,83
+5347;27.09.2025;Customer 206;South;Monitor;4;814,45
+5348;23.09.2025;Customer 119;West;Keyboard;4;187,32
+5349;14.09.2025;Customer 7;North;Webcam;2;113,19
+5350;23.09.2025;Customer 482;West;Keyboard;6;254,89
+5351;07.09.2025;Customer 562;West;Laptop;4;2 988,56
+5352;26.09.2025;Customer 601;West;Webcam;5;275,46
+5353;22.09.2025;Customer 563;West;Laptop;3;2 352,02
+5354;13.09.2025;Customer 457;East;Keyboard;1;43,71
+5355;13.09.2025;Customer 355;West;Monitor;1;194,16
+5356;06.09.2025;Customer 44;West;Webcam;3;151,26
+5357;27.09.2025;Customer 374;East;Keyboard;5;228,43
+5358;15.09.2025;Customer 789;West;Keyboard;6;264,36
+5359;20.09.2025;Customer 355;North;Monitor;4;811,07
+5360;06.09.2025;Customer 717;West;Laptop;1;722,22
+5361;20.09.2025;Customer 205;North;Keyboard;6;269,26
+5362;21.09.2025;Customer 430;East;Headset;1;63,83
+5363;21.09.2025;Customer 883;East;Monitor;1;198,44
+5364;16.09.2025;Customer 620;West;Monitor;5;967,99
+5365;17.09.2025;Customer 535;North;Laptop;1;812,13
+5366;06.09.2025;Customer 331;West;Webcam;2;102,85
+5367;22.09.2025;Customer 461;North;Headset;5;364,19
+5368;06.09.2025;Customer 859;North;Keyboard;3;129,53
+5369;11.09.2025;Customer 137;North;Monitor;4;809,56
+5370;26.09.2025;Customer 561;North;Laptop;6;4 264,16
+5371;25.09.2025;Customer 215;East;Webcam;1;57,65
+5372;01.09.2025;Customer 509;East;Headset;4;253,75
+5373;13.09.2025;Customer 315;West;Keyboard;5;212,33
+5374;03.09.2025;Customer 421;West;Webcam;4;203,69
+5375;05.09.2025;Customer 482;East;Laptop;1;708,73
+5376;01.09.2025;Customer 372;South;Keyboard;3;139,07
+5377;05.09.2025;Customer 325;North;Webcam;3;154,16
+5378;24.09.2025;Customer 417;North;Laptop;3;2 420,49
+5379;07.09.2025;Customer 637;South;Webcam;4;223,34
+5380;24.09.2025;Customer 638;South;Webcam;6;297,72
+5381;24.09.2025;Customer 128;South;Monitor;1;195,36
+5382;14.09.2025;Customer 632;South;Webcam;2;105,26
+5383;05.09.2025;Customer 495;North;Monitor;3;623,82
+5384;23.09.2025;Customer 501;South;Headset;4;261,49
+5385;12.09.2025;Customer 122;South;Laptop;3;2 382,84
+5386;06.09.2025;Customer 100;West;Headset;2;138,40
+5387;27.09.2025;Customer 113;West;Keyboard;6;251,89
+5388;20.09.2025;Customer 784;East;Keyboard;6;254,98
+5389;08.09.2025;Customer 709;South;Keyboard;6;251,74
+5390;03.09.2025;Customer 141;West;Keyboard;2;85,04
+5391;19.09.2025;Customer 380;South;Headset;5;366,86
+5392;17.09.2025;Customer 610;East;Monitor;1;202,37
+5393;02.09.2025;Customer 729;West;Monitor;1;211,37
+5394;01.09.2025;Customer 800;South;Monitor;3;573,57
+5395;09.09.2025;Customer 108;South;Headset;1;72,01
+5396;15.09.2025;Customer 182;South;Laptop;2;1 533,54
+5397;03.09.2025;Customer 57;East;Keyboard;1;43,91
+5398;06.09.2025;Customer 527;West;Keyboard;2;92,30
+5399;19.09.2025;Customer 651;East;Laptop;6;4 894,72
+5400;26.09.2025;Customer 778;East;Keyboard;1;40,78
+5401;06.09.2025;Customer 121;East;Headset;6;418,94
+5402;11.09.2025;Customer 89;West;Headset;4;253,20
+5403;19.09.2025;Customer 123;East;Laptop;5;3 737,41
+5404;24.09.2025;Customer 266;North;Keyboard;5;205,86
+5405;21.09.2025;Customer 297;East;Webcam;5;280,03
+5406;14.09.2025;Customer 715;North;Monitor;3;636,38
+5407;07.09.2025;Customer 566;West;Monitor;2;411,71
+5408;26.09.2025;Customer 261;South;Keyboard;1;41,14
+5409;24.09.2025;Customer 294;South;Webcam;3;160,95
+5410;27.09.2025;Customer 713;East;Headset;4;275,56
+5411;09.09.2025;Customer 649;South;Monitor;6;1 260,24
+5412;06.09.2025;Customer 110;South;Laptop;6;4 633,98
+5413;04.09.2025;Customer 380;South;Webcam;4;227,53
+5414;21.09.2025;Customer 575;South;Laptop;1;746,47
+5415;20.09.2025;Customer 71;North;Webcam;4;214,47
+5416;26.09.2025;Customer 439;East;Laptop;6;4 366,55
+5417;15.09.2025;Customer 244;East;Laptop;6;4 332,11
+5418;21.09.2025;Customer 258;East;Webcam;6;321,62
+5419;14.09.2025;Customer 378;East;Monitor;1;198,48
+5420;26.09.2025;Customer 724;North;Keyboard;3;138,62
+5421;15.09.2025;Customer 352;West;Laptop;4;3 202,84
+5422;11.09.2025;Customer 466;South;Headset;3;213,04
+5423;18.09.2025;Customer 354;West;Monitor;5;1 050,18
+5424;17.09.2025;Customer 207;West;Keyboard;5;210,11
+5425;18.09.2025;Customer 416;West;Webcam;5;258,73
+5426;25.09.2025;Customer 78;East;Webcam;2;114,33
+5427;13.09.2025;Customer 136;West;Monitor;6;1 156,21
+5428;04.09.2025;Customer 310;North;Laptop;2;1 462,32
+5429;05.09.2025;Customer 36;East;Headset;5;363,35
+5430;13.09.2025;Customer 344;North;Monitor;2;440,51
+5431;16.09.2025;Customer 414;North;Headset;5;343,56
+5432;24.09.2025;Customer 267;South;Laptop;3;2 250,78
+5433;20.09.2025;Customer 241;East;Keyboard;4;182,97
+5434;21.09.2025;Customer 269;West;Headset;3;210,08
+5435;19.09.2025;Customer 655;North;Headset;2;144,83
+5436;17.09.2025;Customer 295;West;Laptop;1;746,01
+5437;20.09.2025;Customer 218;West;Laptop;3;2 391,97
+5438;15.09.2025;Customer 651;East;Monitor;4;774,92
+5439;01.09.2025;Customer 841;North;Webcam;1;54,76
+5440;25.09.2025;Customer 726;North;Keyboard;5;204,29
+5441;24.09.2025;Customer 706;East;Laptop;6;4 621,23
+5442;14.09.2025;Customer 349;South;Laptop;2;1 617,53
+5443;13.09.2025;Customer 835;West;Webcam;4;222,15
+5444;15.09.2025;Customer 396;North;Webcam;6;330,45
+5445;08.09.2025;Customer 586;South;Headset;1;67,35
+5446;21.09.2025;Customer 442;North;Headset;3;216,05
+5447;20.09.2025;Customer 845;East;Headset;6;394,29
+5448;11.09.2025;Customer 502;North;Webcam;6;336,91
+5449;23.09.2025;Customer 430;East;Keyboard;5;216,39
+5450;11.09.2025;Customer 190;South;Keyboard;1;44,52
+5451;24.09.2025;Customer 310;West;Monitor;4;758,93
+5452;24.09.2025;Customer 267;North;Keyboard;6;262,60
+5453;14.09.2025;Customer 343;North;Webcam;3;165,34
+5454;09.09.2025;Customer 844;South;Keyboard;5;232,81
+5455;04.09.2025;Customer 859;East;Laptop;5;3 896,17
+5456;27.09.2025;Customer 752;North;Headset;4;285,33
+5457;20.09.2025;Customer 440;West;Laptop;3;2 247,51
+5458;17.09.2025;Customer 418;East;Laptop;6;4 340,50
+5459;19.09.2025;Customer 549;North;Webcam;2;109,15
+5460;04.09.2025;Customer 664;West;Headset;4;270,66
+5461;21.09.2025;Customer 282;West;Headset;6;398,46
+5462;15.09.2025;Customer 15;South;Webcam;4;230,03
+5463;02.09.2025;Customer 732;North;Webcam;3;167,61
+5464;13.09.2025;Customer 721;West;Laptop;4;2 882,00
+5465;02.09.2025;Customer 222;East;Laptop;5;3 942,99
+5466;18.09.2025;Customer 340;East;Keyboard;4;170,64
+5467;17.09.2025;Customer 838;North;Headset;4;252,03
+5468;24.09.2025;Customer 488;South;Keyboard;4;163,07
+5469;19.09.2025;Customer 423;South;Monitor;2;400,68
+5470;03.09.2025;Customer 319;West;Laptop;2;1 451,72
+5471;16.09.2025;Customer 740;East;Monitor;4;811,91
+5472;24.09.2025;Customer 840;East;Headset;5;363,54
+5473;06.09.2025;Customer 838;East;Laptop;6;4 509,46
+5474;07.09.2025;Customer 353;North;Keyboard;5;206,05
+5475;19.09.2025;Customer 423;North;Laptop;1;717,30
+5476;16.09.2025;Customer 414;East;Laptop;5;3 852,41
+5477;24.09.2025;Customer 611;South;Webcam;2;105,28
+5478;15.09.2025;Customer 191;East;Monitor;6;1 144,12
+5479;05.09.2025;Customer 36;North;Laptop;4;2 954,05
+5480;04.09.2025;Customer 123;South;Monitor;6;1 307,47
+5481;27.09.2025;Customer 136;West;Monitor;3;619,69
+5482;22.09.2025;Customer 477;South;Monitor;1;202,50
+5483;02.09.2025;Customer 173;East;Webcam;3;162,24
+5484;03.09.2025;Customer 645;South;Webcam;2;100,91
+5485;13.09.2025;Customer 880;East;Monitor;6;1 189,94
+5486;27.09.2025;Customer 786;West;Headset;2;134,35

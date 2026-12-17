@@ -1,0 +1,25 @@
+ProductID,Product,Category,ListPrice
+P01,Laptop Pro,Technology,300.6
+P02,Wireless Mouse,Technology,440.73
+P03,Monitor 27in,Technology,479.37
+P04,Docking Station,Technology,262.84
+P05,Tablet X,Technology,307.92
+P06,Noise Headset,Technology,602.86
+P07,Standing Desk,Furniture,205.65
+P08,Ergo Chair,Furniture,222.21
+P09,Bookcase,Furniture,450.58
+P10,Filing Cabinet,Furniture,359.51
+P11,Meeting Table,Furniture,288.95
+P12,Lounge Sofa,Furniture,328.68
+P13,Printer Paper,Office Supplies,33.5
+P14,Gel Pens,Office Supplies,23.74
+P15,Binders,Office Supplies,20.28
+P16,Label Maker,Office Supplies,36.66
+P17,Whiteboard,Office Supplies,33.69
+P18,Stapler Set,Office Supplies,29.71
+P19,Laptop Bag,Accessories,86.78
+P20,Desk Lamp,Accessories,71.12
+P21,Cable Kit,Accessories,96.38
+P22,Webcam HD,Accessories,50.96
+P23,Phone Stand,Accessories,71.39
+P24,Power Bank,Accessories,67.29

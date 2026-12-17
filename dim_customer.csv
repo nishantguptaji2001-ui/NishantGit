@@ -1,0 +1,801 @@
+CustomerID,Segment,Region
+C0001,Consumer,Europe
+C0002,Corporate,North America
+C0003,Consumer,North America
+C0004,Small Business,Latin America
+C0005,Small Business,North America
+C0006,Consumer,Asia Pacific
+C0007,Consumer,Europe
+C0008,Consumer,Europe
+C0009,Consumer,Europe
+C0010,Small Business,North America
+C0011,Consumer,Europe
+C0012,Consumer,North America
+C0013,Corporate,Asia Pacific
+C0014,Consumer,Asia Pacific
+C0015,Small Business,North America
+C0016,Consumer,Europe
+C0017,Consumer,Europe
+C0018,Consumer,Latin America
+C0019,Consumer,North America
+C0020,Consumer,North America
+C0021,Small Business,Europe
+C0022,Corporate,Asia Pacific
+C0023,Consumer,Asia Pacific
+C0024,Consumer,Europe
+C0025,Consumer,North America
+C0026,Small Business,Europe
+C0027,Consumer,Europe
+C0028,Corporate,North America
+C0029,Consumer,Europe
+C0030,Consumer,Europe
+C0031,Small Business,North America
+C0032,Corporate,North America
+C0033,Consumer,Europe
+C0034,Consumer,North America
+C0035,Consumer,Europe
+C0036,Consumer,Latin America
+C0037,Consumer,Europe
+C0038,Small Business,North America
+C0039,Consumer,Europe
+C0040,Consumer,Latin America
+C0041,Corporate,Asia Pacific
+C0042,Consumer,Asia Pacific
+C0043,Consumer,Asia Pacific
+C0044,Corporate,Asia Pacific
+C0045,Small Business,Asia Pacific
+C0046,Consumer,Europe
+C0047,Small Business,North America
+C0048,Consumer,Asia Pacific
+C0049,Consumer,Europe
+C0050,Consumer,Latin America
+C0051,Consumer,North America
+C0052,Corporate,Asia Pacific
+C0053,Consumer,North America
+C0054,Small Business,Latin America
+C0055,Consumer,Latin America
+C0056,Consumer,North America
+C0057,Consumer,North America
+C0058,Small Business,Latin America
+C0059,Small Business,Latin America
+C0060,Consumer,Asia Pacific
+C0061,Consumer,North America
+C0062,Consumer,North America
+C0063,Corporate,North America
+C0064,Consumer,Latin America
+C0065,Consumer,Asia Pacific
+C0066,Consumer,Europe
+C0067,Consumer,Asia Pacific
+C0068,Small Business,Latin America
+C0069,Corporate,North America
+C0070,Corporate,Asia Pacific
+C0071,Corporate,North America
+C0072,Corporate,North America
+C0073,Corporate,North America
+C0074,Small Business,North America
+C0075,Consumer,Europe
+C0076,Corporate,North America
+C0077,Consumer,Europe
+C0078,Consumer,North America
+C0079,Corporate,Asia Pacific
+C0080,Small Business,North America
+C0081,Corporate,North America
+C0082,Consumer,North America
+C0083,Consumer,Europe
+C0084,Consumer,Asia Pacific
+C0085,Small Business,Asia Pacific
+C0086,Consumer,Asia Pacific
+C0087,Consumer,Asia Pacific
+C0088,Consumer,Europe
+C0089,Consumer,North America
+C0090,Small Business,North America
+C0091,Corporate,Asia Pacific
+C0092,Consumer,Europe
+C0093,Consumer,Europe
+C0094,Consumer,North America
+C0095,Corporate,North America
+C0096,Consumer,North America
+C0097,Consumer,North America
+C0098,Consumer,Asia Pacific
+C0099,Corporate,North America
+C0100,Corporate,Asia Pacific
+C0101,Consumer,North America
+C0102,Corporate,Europe
+C0103,Consumer,Europe
+C0104,Consumer,Europe
+C0105,Consumer,North America
+C0106,Consumer,Asia Pacific
+C0107,Small Business,Asia Pacific
+C0108,Consumer,Asia Pacific
+C0109,Consumer,North America
+C0110,Corporate,Europe
+C0111,Small Business,North America
+C0112,Small Business,Europe
+C0113,Corporate,North America
+C0114,Consumer,Asia Pacific
+C0115,Small Business,Europe
+C0116,Corporate,Latin America
+C0117,Consumer,North America
+C0118,Consumer,Europe
+C0119,Consumer,Europe
+C0120,Small Business,Asia Pacific
+C0121,Corporate,Asia Pacific
+C0122,Small Business,North America
+C0123,Corporate,North America
+C0124,Consumer,Asia Pacific
+C0125,Corporate,Europe
+C0126,Consumer,North America
+C0127,Consumer,Latin America
+C0128,Consumer,Asia Pacific
+C0129,Consumer,North America
+C0130,Consumer,Europe
+C0131,Corporate,Latin America
+C0132,Corporate,North America
+C0133,Consumer,Latin America
+C0134,Corporate,Asia Pacific
+C0135,Consumer,Asia Pacific
+C0136,Corporate,Asia Pacific
+C0137,Consumer,Asia Pacific
+C0138,Corporate,Europe
+C0139,Consumer,Europe
+C0140,Corporate,North America
+C0141,Corporate,Europe
+C0142,Corporate,Asia Pacific
+C0143,Consumer,Europe
+C0144,Small Business,Asia Pacific
+C0145,Consumer,Europe
+C0146,Consumer,Asia Pacific
+C0147,Corporate,Asia Pacific
+C0148,Consumer,North America
+C0149,Consumer,Asia Pacific
+C0150,Corporate,North America
+C0151,Corporate,North America
+C0152,Corporate,North America
+C0153,Small Business,North America
+C0154,Corporate,Europe
+C0155,Consumer,North America
+C0156,Corporate,North America
+C0157,Consumer,Asia Pacific
+C0158,Corporate,North America
+C0159,Consumer,Asia Pacific
+C0160,Consumer,North America
+C0161,Small Business,Asia Pacific
+C0162,Corporate,North America
+C0163,Corporate,Asia Pacific
+C0164,Corporate,Europe
+C0165,Corporate,Asia Pacific
+C0166,Consumer,North America
+C0167,Corporate,Asia Pacific
+C0168,Consumer,North America
+C0169,Corporate,Asia Pacific
+C0170,Small Business,Asia Pacific
+C0171,Corporate,North America
+C0172,Small Business,North America
+C0173,Consumer,Asia Pacific
+C0174,Small Business,Latin America
+C0175,Consumer,Latin America
+C0176,Small Business,Europe
+C0177,Consumer,Asia Pacific
+C0178,Consumer,North America
+C0179,Corporate,North America
+C0180,Consumer,Europe
+C0181,Consumer,Europe
+C0182,Small Business,Asia Pacific
+C0183,Consumer,North America
+C0184,Corporate,Europe
+C0185,Consumer,Latin America
+C0186,Corporate,North America
+C0187,Consumer,Europe
+C0188,Consumer,Europe
+C0189,Corporate,Latin America
+C0190,Small Business,North America
+C0191,Consumer,Asia Pacific
+C0192,Consumer,Europe
+C0193,Consumer,Europe
+C0194,Consumer,North America
+C0195,Small Business,Europe
+C0196,Consumer,Europe
+C0197,Small Business,Europe
+C0198,Corporate,Europe
+C0199,Consumer,Europe
+C0200,Consumer,Asia Pacific
+C0201,Consumer,Europe
+C0202,Corporate,Europe
+C0203,Corporate,Latin America
+C0204,Consumer,North America
+C0205,Consumer,North America
+C0206,Small Business,Latin America
+C0207,Corporate,North America
+C0208,Consumer,North America
+C0209,Consumer,Europe
+C0210,Corporate,North America
+C0211,Small Business,North America
+C0212,Consumer,Asia Pacific
+C0213,Consumer,North America
+C0214,Consumer,North America
+C0215,Corporate,North America
+C0216,Consumer,Latin America
+C0217,Consumer,Europe
+C0218,Consumer,North America
+C0219,Consumer,Asia Pacific
+C0220,Corporate,Latin America
+C0221,Corporate,Europe
+C0222,Consumer,Asia Pacific
+C0223,Consumer,North America
+C0224,Consumer,North America
+C0225,Small Business,Europe
+C0226,Small Business,North America
+C0227,Consumer,North America
+C0228,Small Business,North America
+C0229,Small Business,North America
+C0230,Consumer,Asia Pacific
+C0231,Corporate,Asia Pacific
+C0232,Consumer,North America
+C0233,Consumer,North America
+C0234,Corporate,Asia Pacific
+C0235,Consumer,Asia Pacific
+C0236,Corporate,Europe
+C0237,Small Business,Asia Pacific
+C0238,Small Business,North America
+C0239,Consumer,Asia Pacific
+C0240,Consumer,Asia Pacific
+C0241,Small Business,Europe
+C0242,Small Business,North America
+C0243,Small Business,North America
+C0244,Corporate,Europe
+C0245,Corporate,Europe
+C0246,Consumer,North America
+C0247,Consumer,Europe
+C0248,Consumer,Latin America
+C0249,Corporate,North America
+C0250,Consumer,North America
+C0251,Corporate,North America
+C0252,Corporate,Europe
+C0253,Consumer,Europe
+C0254,Small Business,Asia Pacific
+C0255,Consumer,North America
+C0256,Consumer,North America
+C0257,Consumer,Latin America
+C0258,Small Business,North America
+C0259,Consumer,North America
+C0260,Consumer,Europe
+C0261,Consumer,North America
+C0262,Corporate,North America
+C0263,Consumer,Europe
+C0264,Consumer,Europe
+C0265,Consumer,Europe
+C0266,Consumer,Europe
+C0267,Corporate,Europe
+C0268,Corporate,North America
+C0269,Small Business,Europe
+C0270,Small Business,Europe
+C0271,Small Business,North America
+C0272,Corporate,Europe
+C0273,Consumer,North America
+C0274,Corporate,Asia Pacific
+C0275,Consumer,North America
+C0276,Consumer,North America
+C0277,Consumer,Asia Pacific
+C0278,Corporate,Asia Pacific
+C0279,Consumer,Asia Pacific
+C0280,Consumer,Asia Pacific
+C0281,Consumer,Europe
+C0282,Corporate,Europe
+C0283,Consumer,Europe
+C0284,Consumer,Europe
+C0285,Corporate,Latin America
+C0286,Consumer,North America
+C0287,Consumer,Asia Pacific
+C0288,Corporate,North America
+C0289,Corporate,North America
+C0290,Small Business,Latin America
+C0291,Consumer,North America
+C0292,Corporate,Europe
+C0293,Consumer,Latin America
+C0294,Consumer,Europe
+C0295,Corporate,Europe
+C0296,Consumer,Asia Pacific
+C0297,Consumer,Latin America
+C0298,Consumer,Latin America
+C0299,Consumer,North America
+C0300,Consumer,North America
+C0301,Corporate,North America
+C0302,Small Business,North America
+C0303,Consumer,Asia Pacific
+C0304,Consumer,Asia Pacific
+C0305,Corporate,North America
+C0306,Consumer,North America
+C0307,Consumer,North America
+C0308,Consumer,Asia Pacific
+C0309,Consumer,Asia Pacific
+C0310,Consumer,Europe
+C0311,Corporate,Europe
+C0312,Corporate,Latin America
+C0313,Corporate,Asia Pacific
+C0314,Small Business,North America
+C0315,Consumer,Asia Pacific
+C0316,Corporate,Asia Pacific
+C0317,Consumer,Latin America
+C0318,Consumer,Europe
+C0319,Small Business,North America
+C0320,Corporate,Europe
+C0321,Small Business,North America
+C0322,Small Business,Europe
+C0323,Small Business,Asia Pacific
+C0324,Consumer,Europe
+C0325,Consumer,Asia Pacific
+C0326,Consumer,Europe
+C0327,Consumer,North America
+C0328,Corporate,North America
+C0329,Consumer,Europe
+C0330,Corporate,Asia Pacific
+C0331,Corporate,Europe
+C0332,Consumer,Asia Pacific
+C0333,Corporate,Europe
+C0334,Consumer,Asia Pacific
+C0335,Consumer,Latin America
+C0336,Corporate,Asia Pacific
+C0337,Corporate,Asia Pacific
+C0338,Consumer,Latin America
+C0339,Consumer,Asia Pacific
+C0340,Small Business,Asia Pacific
+C0341,Consumer,North America
+C0342,Consumer,North America
+C0343,Consumer,Latin America
+C0344,Consumer,North America
+C0345,Small Business,North America
+C0346,Consumer,North America
+C0347,Small Business,Europe
+C0348,Consumer,North America
+C0349,Consumer,Asia Pacific
+C0350,Corporate,North America
+C0351,Consumer,Asia Pacific
+C0352,Consumer,Latin America
+C0353,Consumer,Asia Pacific
+C0354,Consumer,Europe
+C0355,Consumer,Europe
+C0356,Consumer,Asia Pacific
+C0357,Small Business,Asia Pacific
+C0358,Consumer,North America
+C0359,Consumer,North America
+C0360,Corporate,Asia Pacific
+C0361,Small Business,Europe
+C0362,Consumer,North America
+C0363,Consumer,Europe
+C0364,Corporate,Europe
+C0365,Corporate,North America
+C0366,Corporate,Asia Pacific
+C0367,Consumer,North America
+C0368,Consumer,North America
+C0369,Corporate,North America
+C0370,Corporate,North America
+C0371,Small Business,Asia Pacific
+C0372,Corporate,Europe
+C0373,Consumer,North America
+C0374,Consumer,Europe
+C0375,Small Business,North America
+C0376,Corporate,Asia Pacific
+C0377,Corporate,Asia Pacific
+C0378,Corporate,North America
+C0379,Consumer,Europe
+C0380,Consumer,North America
+C0381,Corporate,North America
+C0382,Consumer,Asia Pacific
+C0383,Corporate,Latin America
+C0384,Small Business,North America
+C0385,Small Business,Europe
+C0386,Consumer,North America
+C0387,Consumer,North America
+C0388,Small Business,Europe
+C0389,Consumer,North America
+C0390,Small Business,Asia Pacific
+C0391,Consumer,Asia Pacific
+C0392,Consumer,North America
+C0393,Corporate,Europe
+C0394,Small Business,North America
+C0395,Small Business,Asia Pacific
+C0396,Consumer,North America
+C0397,Corporate,Asia Pacific
+C0398,Corporate,Europe
+C0399,Consumer,Europe
+C0400,Small Business,North America
+C0401,Corporate,Asia Pacific
+C0402,Small Business,North America
+C0403,Consumer,Asia Pacific
+C0404,Corporate,Europe
+C0405,Consumer,Europe
+C0406,Corporate,Asia Pacific
+C0407,Corporate,North America
+C0408,Corporate,Asia Pacific
+C0409,Consumer,Europe
+C0410,Corporate,Asia Pacific
+C0411,Consumer,Asia Pacific
+C0412,Small Business,Latin America
+C0413,Consumer,Europe
+C0414,Consumer,North America
+C0415,Consumer,Latin America
+C0416,Consumer,Europe
+C0417,Small Business,Europe
+C0418,Consumer,Asia Pacific
+C0419,Small Business,North America
+C0420,Corporate,Latin America
+C0421,Small Business,Asia Pacific
+C0422,Consumer,Europe
+C0423,Small Business,North America
+C0424,Corporate,Asia Pacific
+C0425,Corporate,Latin America
+C0426,Corporate,Asia Pacific
+C0427,Corporate,Latin America
+C0428,Consumer,North America
+C0429,Corporate,Asia Pacific
+C0430,Consumer,Asia Pacific
+C0431,Consumer,Europe
+C0432,Corporate,North America
+C0433,Consumer,Europe
+C0434,Small Business,North America
+C0435,Consumer,North America
+C0436,Small Business,Latin America
+C0437,Small Business,Asia Pacific
+C0438,Small Business,Europe
+C0439,Small Business,Asia Pacific
+C0440,Consumer,Asia Pacific
+C0441,Consumer,Europe
+C0442,Consumer,North America
+C0443,Consumer,North America
+C0444,Consumer,Europe
+C0445,Consumer,Europe
+C0446,Consumer,North America
+C0447,Small Business,North America
+C0448,Consumer,North America
+C0449,Corporate,North America
+C0450,Consumer,Latin America
+C0451,Corporate,North America
+C0452,Small Business,Europe
+C0453,Consumer,Europe
+C0454,Corporate,North America
+C0455,Consumer,Europe
+C0456,Consumer,Europe
+C0457,Consumer,North America
+C0458,Consumer,Latin America
+C0459,Consumer,Europe
+C0460,Corporate,North America
+C0461,Consumer,Latin America
+C0462,Consumer,North America
+C0463,Small Business,Asia Pacific
+C0464,Consumer,Europe
+C0465,Consumer,North America
+C0466,Consumer,North America
+C0467,Small Business,Europe
+C0468,Corporate,North America
+C0469,Corporate,North America
+C0470,Small Business,Europe
+C0471,Consumer,Europe
+C0472,Small Business,Asia Pacific
+C0473,Consumer,North America
+C0474,Corporate,North America
+C0475,Corporate,Asia Pacific
+C0476,Corporate,North America
+C0477,Consumer,Europe
+C0478,Consumer,Europe
+C0479,Consumer,Latin America
+C0480,Consumer,North America
+C0481,Small Business,Asia Pacific
+C0482,Small Business,North America
+C0483,Corporate,North America
+C0484,Corporate,Europe
+C0485,Small Business,North America
+C0486,Consumer,Europe
+C0487,Small Business,Asia Pacific
+C0488,Consumer,North America
+C0489,Consumer,Asia Pacific
+C0490,Corporate,Europe
+C0491,Corporate,Latin America
+C0492,Corporate,North America
+C0493,Corporate,North America
+C0494,Consumer,Europe
+C0495,Corporate,North America
+C0496,Small Business,Europe
+C0497,Corporate,Latin America
+C0498,Small Business,North America
+C0499,Corporate,North America
+C0500,Small Business,North America
+C0501,Consumer,Europe
+C0502,Small Business,Asia Pacific
+C0503,Consumer,Asia Pacific
+C0504,Small Business,Europe
+C0505,Consumer,North America
+C0506,Corporate,North America
+C0507,Small Business,North America
+C0508,Corporate,North America
+C0509,Corporate,Latin America
+C0510,Small Business,Europe
+C0511,Consumer,North America
+C0512,Consumer,Europe
+C0513,Corporate,Europe
+C0514,Small Business,North America
+C0515,Corporate,Latin America
+C0516,Consumer,Latin America
+C0517,Consumer,North America
+C0518,Consumer,Asia Pacific
+C0519,Consumer,Europe
+C0520,Consumer,Asia Pacific
+C0521,Corporate,Europe
+C0522,Consumer,Asia Pacific
+C0523,Small Business,Europe
+C0524,Consumer,North America
+C0525,Consumer,Asia Pacific
+C0526,Consumer,Europe
+C0527,Small Business,Europe
+C0528,Consumer,Asia Pacific
+C0529,Consumer,Asia Pacific
+C0530,Small Business,Latin America
+C0531,Consumer,Europe
+C0532,Small Business,Europe
+C0533,Consumer,North America
+C0534,Small Business,North America
+C0535,Consumer,North America
+C0536,Consumer,North America
+C0537,Corporate,Europe
+C0538,Small Business,North America
+C0539,Small Business,Latin America
+C0540,Corporate,Europe
+C0541,Small Business,Europe
+C0542,Small Business,Latin America
+C0543,Corporate,Asia Pacific
+C0544,Consumer,Asia Pacific
+C0545,Small Business,Latin America
+C0546,Consumer,Asia Pacific
+C0547,Consumer,North America
+C0548,Corporate,Latin America
+C0549,Consumer,North America
+C0550,Consumer,Asia Pacific
+C0551,Consumer,Europe
+C0552,Corporate,North America
+C0553,Corporate,Europe
+C0554,Small Business,Europe
+C0555,Small Business,Asia Pacific
+C0556,Small Business,Asia Pacific
+C0557,Corporate,Asia Pacific
+C0558,Corporate,North America
+C0559,Corporate,Europe
+C0560,Consumer,North America
+C0561,Consumer,Asia Pacific
+C0562,Corporate,North America
+C0563,Consumer,Europe
+C0564,Corporate,North America
+C0565,Consumer,Asia Pacific
+C0566,Consumer,Latin America
+C0567,Corporate,North America
+C0568,Consumer,Asia Pacific
+C0569,Consumer,North America
+C0570,Consumer,Asia Pacific
+C0571,Consumer,North America
+C0572,Consumer,Europe
+C0573,Corporate,Europe
+C0574,Consumer,North America
+C0575,Consumer,North America
+C0576,Corporate,Europe
+C0577,Small Business,Asia Pacific
+C0578,Consumer,Latin America
+C0579,Consumer,North America
+C0580,Consumer,North America
+C0581,Consumer,North America
+C0582,Consumer,North America
+C0583,Consumer,North America
+C0584,Consumer,North America
+C0585,Consumer,Asia Pacific
+C0586,Consumer,North America
+C0587,Corporate,Europe
+C0588,Consumer,North America
+C0589,Consumer,North America
+C0590,Consumer,Europe
+C0591,Consumer,Europe
+C0592,Consumer,Europe
+C0593,Consumer,North America
+C0594,Small Business,Europe
+C0595,Corporate,Latin America
+C0596,Consumer,North America
+C0597,Consumer,North America
+C0598,Consumer,Europe
+C0599,Consumer,North America
+C0600,Consumer,North America
+C0601,Corporate,Latin America
+C0602,Consumer,North America
+C0603,Consumer,Latin America
+C0604,Corporate,Europe
+C0605,Corporate,North America
+C0606,Corporate,North America
+C0607,Small Business,North America
+C0608,Consumer,Europe
+C0609,Consumer,Latin America
+C0610,Corporate,North America
+C0611,Corporate,North America
+C0612,Small Business,North America
+C0613,Small Business,North America
+C0614,Corporate,North America
+C0615,Corporate,Latin America
+C0616,Corporate,Asia Pacific
+C0617,Consumer,Latin America
+C0618,Corporate,Europe
+C0619,Consumer,Asia Pacific
+C0620,Consumer,Asia Pacific
+C0621,Consumer,North America
+C0622,Consumer,Europe
+C0623,Small Business,North America
+C0624,Corporate,Europe
+C0625,Corporate,Asia Pacific
+C0626,Consumer,North America
+C0627,Consumer,North America
+C0628,Consumer,Asia Pacific
+C0629,Corporate,Europe
+C0630,Small Business,North America
+C0631,Corporate,North America
+C0632,Small Business,North America
+C0633,Consumer,Asia Pacific
+C0634,Corporate,Europe
+C0635,Consumer,Latin America
+C0636,Corporate,Europe
+C0637,Consumer,Latin America
+C0638,Corporate,Latin America
+C0639,Corporate,Europe
+C0640,Consumer,Asia Pacific
+C0641,Consumer,North America
+C0642,Corporate,North America
+C0643,Consumer,Europe
+C0644,Consumer,North America
+C0645,Consumer,Europe
+C0646,Consumer,Europe
+C0647,Small Business,Asia Pacific
+C0648,Small Business,Asia Pacific
+C0649,Consumer,North America
+C0650,Small Business,Asia Pacific
+C0651,Small Business,Europe
+C0652,Consumer,Europe
+C0653,Consumer,Europe
+C0654,Corporate,Asia Pacific
+C0655,Consumer,North America
+C0656,Small Business,North America
+C0657,Consumer,Asia Pacific
+C0658,Corporate,Asia Pacific
+C0659,Corporate,Asia Pacific
+C0660,Consumer,North America
+C0661,Small Business,North America
+C0662,Consumer,Europe
+C0663,Consumer,Asia Pacific
+C0664,Consumer,Asia Pacific
+C0665,Consumer,Europe
+C0666,Corporate,Europe
+C0667,Consumer,North America
+C0668,Small Business,Europe
+C0669,Consumer,North America
+C0670,Small Business,Asia Pacific
+C0671,Consumer,Europe
+C0672,Consumer,Asia Pacific
+C0673,Consumer,Asia Pacific
+C0674,Consumer,Latin America
+C0675,Consumer,Asia Pacific
+C0676,Consumer,North America
+C0677,Small Business,Asia Pacific
+C0678,Corporate,North America
+C0679,Corporate,North America
+C0680,Consumer,Europe
+C0681,Small Business,Asia Pacific
+C0682,Corporate,Asia Pacific
+C0683,Corporate,North America
+C0684,Small Business,North America
+C0685,Corporate,Asia Pacific
+C0686,Consumer,Latin America
+C0687,Consumer,North America
+C0688,Small Business,North America
+C0689,Corporate,Asia Pacific
+C0690,Corporate,Europe
+C0691,Consumer,Asia Pacific
+C0692,Consumer,North America
+C0693,Small Business,Europe
+C0694,Consumer,Asia Pacific
+C0695,Small Business,Europe
+C0696,Corporate,Europe
+C0697,Consumer,North America
+C0698,Consumer,Asia Pacific
+C0699,Consumer,Europe
+C0700,Corporate,North America
+C0701,Corporate,Europe
+C0702,Consumer,Asia Pacific
+C0703,Consumer,Asia Pacific
+C0704,Corporate,North America
+C0705,Consumer,Europe
+C0706,Corporate,Europe
+C0707,Small Business,Asia Pacific
+C0708,Corporate,Asia Pacific
+C0709,Consumer,Asia Pacific
+C0710,Small Business,Asia Pacific
+C0711,Corporate,Europe
+C0712,Corporate,Europe
+C0713,Consumer,North America
+C0714,Corporate,Asia Pacific
+C0715,Consumer,North America
+C0716,Consumer,Europe
+C0717,Consumer,North America
+C0718,Consumer,Europe
+C0719,Consumer,Europe
+C0720,Consumer,Europe
+C0721,Corporate,Europe
+C0722,Corporate,North America
+C0723,Corporate,Europe
+C0724,Small Business,Asia Pacific
+C0725,Consumer,Europe
+C0726,Consumer,North America
+C0727,Consumer,North America
+C0728,Consumer,Europe
+C0729,Consumer,North America
+C0730,Consumer,Latin America
+C0731,Consumer,North America
+C0732,Consumer,North America
+C0733,Corporate,Europe
+C0734,Consumer,North America
+C0735,Corporate,Asia Pacific
+C0736,Consumer,Latin America
+C0737,Consumer,Asia Pacific
+C0738,Consumer,Europe
+C0739,Consumer,Latin America
+C0740,Consumer,North America
+C0741,Corporate,Europe
+C0742,Small Business,North America
+C0743,Consumer,Europe
+C0744,Corporate,Latin America
+C0745,Corporate,Asia Pacific
+C0746,Corporate,Europe
+C0747,Consumer,Europe
+C0748,Small Business,Europe
+C0749,Consumer,Europe
+C0750,Corporate,Europe
+C0751,Corporate,Europe
+C0752,Small Business,North America
+C0753,Corporate,Europe
+C0754,Small Business,Asia Pacific
+C0755,Consumer,North America
+C0756,Corporate,North America
+C0757,Corporate,Asia Pacific
+C0758,Corporate,North America
+C0759,Corporate,North America
+C0760,Corporate,Asia Pacific
+C0761,Consumer,North America
+C0762,Corporate,North America
+C0763,Consumer,Latin America
+C0764,Consumer,Europe
+C0765,Consumer,Asia Pacific
+C0766,Consumer,Asia Pacific
+C0767,Corporate,North America
+C0768,Corporate,North America
+C0769,Consumer,Latin America
+C0770,Consumer,North America
+C0771,Consumer,Europe
+C0772,Corporate,Latin America
+C0773,Consumer,North America
+C0774,Consumer,Latin America
+C0775,Consumer,Europe
+C0776,Consumer,Europe
+C0777,Consumer,North America
+C0778,Small Business,Europe
+C0779,Consumer,Asia Pacific
+C0780,Corporate,Europe
+C0781,Consumer,North America
+C0782,Corporate,North America
+C0783,Consumer,North America
+C0784,Consumer,Europe
+C0785,Consumer,Asia Pacific
+C0786,Corporate,North America
+C0787,Corporate,Europe
+C0788,Corporate,Europe
+C0789,Consumer,Europe
+C0790,Consumer,Europe
+C0791,Consumer,Europe
+C0792,Consumer,North America
+C0793,Corporate,Asia Pacific
+C0794,Consumer,Europe
+C0795,Consumer,North America
+C0796,Consumer,Latin America
+C0797,Corporate,Asia Pacific
+C0798,Consumer,North America
+C0799,Corporate,Latin America
+C0800,Corporate,Europe
